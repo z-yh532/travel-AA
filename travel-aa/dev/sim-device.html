@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>云同步隔离测试设备</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // 仅开发测试用：把本 iframe 伪装成一台独立设备。
+      // 账本/身份重定向到独立存储键，禁用 BroadcastChannel 并屏蔽 storage 事件，
+      // 使跨窗口数据只能走云端同步通道。
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var device = (q.get('device') || 'b').toLowerCase();
+        var route = q.get('route') || '/';
+        var suffix = '.sim' + device.toUpperCase();
+        var LEDGER = 'travel-aa.ledger.v2';
+        var ID = 'travel-aa.cloud.identity.v1';
+        var ROOMS = 'travel-aa.cloud.rooms.v1';
+        var p = Storage.prototype;
+        var s = p.setItem, g = p.getItem, r = p.removeItem;
+        var map = {};
+        map[LEDGER] = LEDGER + suffix;
+        map[ID] = ID + suffix;
+        var identities = {
+          b: { id: 'dev_sim_b', name: '测试设备B' },
+          c: { id: 'dev_sim_c', name: '朋友C' },
+        };
+        if (device === 'b') {
+          s.call(localStorage, map[LEDGER], g.call(localStorage, LEDGER));
+        } else {
+          map[ROOMS] = ROOMS + suffix;
+          s.call(localStorage, map[ROOMS], '{}');
+        }
+        s.call(localStorage, map[ID], JSON.stringify(identities[device] || identities.b));
+        p.setItem = function (k, v) { return s.call(this, map[k] || k, v); };
+        p.getItem = function (k) { return g.call(this, map[k] || k); };
+        p.removeItem = function (k) { return r.call(this, map[k] || k); };
+        window.BroadcastChannel = undefined;
+        window.addEventListener('storage', function (e) { e.stopImmediatePropagation(); }, true);
+        history.replaceState(null, '', route);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

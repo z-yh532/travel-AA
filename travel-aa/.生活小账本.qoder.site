@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "name": "生活小账本",
+  "design": {
+    "version": 1,
+    "pages": [
+      {
+        "id": "home",
+        "path": "/",
+        "title": "日常记账"
+      },
+      {
+        "id": "record",
+        "path": "/record",
+        "title": "记一笔"
+      },
+      {
+        "id": "expenses",
+        "path": "/expenses",
+        "title": "账单明细"
+      },
+      {
+        "id": "groups",
+        "path": "/groups",
+        "title": "AA 群组"
+      },
+      {
+        "id": "group-session",
+        "path": "/groups/demo_group",
+        "title": "群组会话"
+      },
+      {
+        "id": "aa-record",
+        "path": "/groups/demo_group/record",
+        "title": "记 AA 账"
+      },
+      {
+        "id": "join",
+        "path": "/join/DEMO1234",
+        "title": "邀请加入"
+      },
+      {
+        "id": "settlement",
+        "path": "/settlement",
+        "title": "结算控制台"
+      },
+      {
+        "id": "card",
+        "path": "/card",
+        "title": "结算卡片"
+      }
+    ],
+    "capabilities": [
+      "appearance",
+      "radius",
+      "spacing",
+      "typography",
+      "motion"
+    ]
+  },
+  "publication": {
+    "actionId": "e4755b87-c435-4ff2-90c5-24a6b3c6befb",
+    "projectId": "01a20303-db62-7c4d-9d0b-e7dafae29dbc",
+    "siteId": "01a20303-db63-7853-8570-d7391501db84",
+    "deploymentId": "01a21816-9f33-71c4-a06b-31666e6241b9",
+    "artifactSha256": "96d21b1d14c17ea53d7ece1b14451adc741240e421c148515d31d38b674a65e7",
+    "indexSha256": "cda45229da728cad2fcb867cff6324e63c09e62a99ab8285bdf0577a0f372597",
+    "indexHtml": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9InpoLUNOIj4KICA8aGVhZD4KICAgIDxtZXRhIGNoYXJzZXQ9IlVURi04IiAvPgogICAgPG1ldGEKICAgICAgbmFtZT0idmlld3BvcnQiCiAgICAgIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAsIG1heGltdW0tc2NhbGU9MS4wLCB1c2VyLXNjYWxhYmxlPW5vLCB2aWV3cG9ydC1maXQ9Y292ZXIiCiAgICAvPgogICAgPG1ldGEgbmFtZT0idGhlbWUtY29sb3IiIGNvbnRlbnQ9IiNmNWY3ZjYiIC8+CiAgICA8dGl0bGU+55Sf5rS75bCP6LSm5pysIMK3IEFBIOa4hei0pjwvdGl0bGU+CiAgICA8c2NyaXB0IHR5cGU9Im1vZHVsZSIgY3Jvc3NvcmlnaW4gc3JjPSIvYXNzZXRzL2luZGV4LURzSzdNRGQ4LmpzIj48L3NjcmlwdD4KICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgY3Jvc3NvcmlnaW4gaHJlZj0iL2Fzc2V0cy9pbmRleC1EbWhZbmwxeS5jc3MiPgogIDwvaGVhZD4KICA8Ym9keT4KICAgIDxkaXYgaWQ9InJvb3QiPjwvZGl2PgogIDwvYm9keT4KPC9odG1sPgo=",
+    "releaseId": "01a21817-365a-7a69-bd30-a92b478a17c4"
+  },
+  "actionId": "e4755b87-c435-4ff2-90c5-24a6b3c6befb",
+  "projectId": "01a20303-db62-7c4d-9d0b-e7dafae29dbc",
+  "siteId": "01a20303-db63-7853-8570-d7391501db84",
+  "deploymentId": "01a21816-9f33-71c4-a06b-31666e6241b9",
+  "artifactSha256": "96d21b1d14c17ea53d7ece1b14451adc741240e421c148515d31d38b674a65e7",
+  "indexSha256": "cda45229da728cad2fcb867cff6324e63c09e62a99ab8285bdf0577a0f372597",
+  "indexHtml": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9InpoLUNOIj4KICA8aGVhZD4KICAgIDxtZXRhIGNoYXJzZXQ9IlVURi04IiAvPgogICAgPG1ldGEKICAgICAgbmFtZT0idmlld3BvcnQiCiAgICAgIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAsIG1heGltdW0tc2NhbGU9MS4wLCB1c2VyLXNjYWxhYmxlPW5vLCB2aWV3cG9ydC1maXQ9Y292ZXIiCiAgICAvPgogICAgPG1ldGEgbmFtZT0idGhlbWUtY29sb3IiIGNvbnRlbnQ9IiNmNWY3ZjYiIC8+CiAgICA8dGl0bGU+55Sf5rS75bCP6LSm5pysIMK3IEFBIOa4hei0pjwvdGl0bGU+CiAgICA8c2NyaXB0IHR5cGU9Im1vZHVsZSIgY3Jvc3NvcmlnaW4gc3JjPSIvYXNzZXRzL2luZGV4LURzSzdNRGQ4LmpzIj48L3NjcmlwdD4KICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgY3Jvc3NvcmlnaW4gaHJlZj0iL2Fzc2V0cy9pbmRleC1EbWhZbmwxeS5jc3MiPgogIDwvaGVhZD4KICA8Ym9keT4KICAgIDxkaXYgaWQ9InJvb3QiPjwvZGl2PgogIDwvYm9keT4KPC9odG1sPgo=",
+  "releaseId": "01a21817-365a-7a69-bd30-a92b478a17c4"
+}
